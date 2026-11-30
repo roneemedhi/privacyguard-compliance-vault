@@ -2,7 +2,8 @@
 
 > **Cross-border data privacy governance and automated regulatory audit vault.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://privacyguard-complia-wrpe.bolt.host/)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **PrivacyGuard** helps global product and legal operations teams track cross-border data residency, GDPR/UK-GDPR/DPDP compliance obligations, and vendor risk assessments in a centralized audit vault.
